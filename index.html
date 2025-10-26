@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Railway Ticket Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚆 Railway Ticket Booking System</h1>
+
+  <div class="container">
+    <h2>Add Train</h2>
+    <form id="trainForm">
+      <input type="text" id="trainNo" placeholder="Train No" required>
+      <input type="text" id="trainName" placeholder="Train Name" required>
+      <input type="text" id="source" placeholder="Source" required>
+      <input type="text" id="destination" placeholder="Destination" required>
+      <input type="number" id="totalSeats" placeholder="Total Seats" required>
+      <input type="number" id="fare" placeholder="Fare" required>
+      <button type="submit">Add Train</button>
+    </form>
+
+    <h2>Train List</h2>
+    <table id="trainTable">
+      <thead>
+        <tr>
+          <th>No</th><th>Name</th><th>Source</th><th>Destination</th><th>Seats</th><th>Fare</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <hr>
+
+    <h2>Book Ticket</h2>
+    <form id="bookingForm">
+      <input type="text" id="passengerName" placeholder="Passenger Name" required>
+      <input type="number" id="trainNoBook" placeholder="Train No" required>
+      <input type="number" id="seatsBook" placeholder="Seats to Book" required>
+      <button type="submit">Book Ticket</button>
+    </form>
+
+    <h2>Cancel Ticket</h2>
+    <form id="cancelForm">
+      <input type="number" id="bookingIdCancel" placeholder="Booking ID" required>
+      <button type="submit">Cancel Ticket</button>
+    </form>
+
+    <h2>Bookings</h2>
+    <table id="bookingTable">
+      <thead>
+        <tr>
+          <th>ID</th><th>Passenger</th><th>Train No</th><th>Seats</th><th>Total Fare</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
